@@ -1,0 +1,6 @@
+id=tabs6lite_liveblur_sf
+name=TabS6Lite LiveBlur (SurfaceFlinger Props)
+version=v1.0.0
+versionCode=1
+author=TabS6Lite-LiveBlur (ported from TabS9FE-LiveBlur / teteonauta/TabS10FE-LiveBlur)
+description=Enables native SurfaceFlinger background blur properties for TabS6Lite LiveBlur on Galaxy Tab S6 Lite 2020 (SM-P610, One UI 5.1.1).

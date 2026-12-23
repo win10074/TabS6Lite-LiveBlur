@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TabS6Lite LiveBlur</string>
+    <string name="xposed_description">Enables native One UI 5.1.1 Live Blur, HighEnd animations, frosted glass, and Google Discover on Galaxy Tab S6 Lite 2020 (SM-P610).</string>
+</resources>
